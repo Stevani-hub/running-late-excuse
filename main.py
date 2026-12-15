@@ -1,7 +1,7 @@
 import os
 
 LINE = "I'm late because yesterday I put my keys in a safe place, and past me now refuses to testify where."
-assert 1 <= len(LINE) <= 140
+assert 1 <= len(LINE) <= 140 and LINE.endswith(".")
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
